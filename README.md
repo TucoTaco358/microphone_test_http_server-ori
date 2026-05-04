@@ -1,3 +1,4 @@
+important! in order to use the project correctly you need to use ESP Async WebServer by ESP32ASYNC version 3.9.5! with the library Async TCP and board version 3.3.6 !
 this test records audio from I2S microphone model INMP441 , and allows you to download the file for testing on PC or phone
 
 **Uses no audio library, only the built-in I2S library**. The audio is encoded as WAV file not as MP3, there is a limit on the maximum recording time, about 35 seconds. Recordings of up to 10 seconds are recommended for testing.
