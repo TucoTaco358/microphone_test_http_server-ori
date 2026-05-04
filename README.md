@@ -1,4 +1,4 @@
-important! in order to use the project correctly you need to use ESP Async WebServer by ESP32ASYNC version 3.9.5! with the library Async TCP and board version 3.3.6 !
+important! in order to use the project correctly you need to use ESP Async WebServer by ESP32ASYNC version 3.9.5! with the library Async TCP and board version 3.3.6 ! tested in may 2026
 
 
 this test records audio from I2S microphone model INMP441 , and allows you to download the file for testing on PC or phone
